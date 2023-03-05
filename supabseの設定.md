@@ -14,7 +14,6 @@ supabase-jsの書き方上、joinしてカウントを取ってくる書き方�
 
 supabaseに作成したDBにはRLS (Row Level Security) が設定してある
 そのため、アプリ側からデータのselect, insertができるようにするためAuthenticationにてpolicyの作成が必要
-イベント提案・投票アプリでは、匿名による提案・投票を可能としているため制限をゆるく設定している
 （設定内容は三宮.dev slackにて運営のてさおに確認してください）
 
 今後、ユーザ制限など必要になればissueとして実装する
